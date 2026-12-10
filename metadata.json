@@ -1,0 +1,6 @@
+{
+  "name": "KartoFlow",
+  "description": "Consistent AI cartoon video template studio with storyboard presets, timeline editor, and Indonesian/English voiceover.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

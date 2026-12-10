@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#0D1017"/>
+  <rect x="24" y="24" width="464" height="464" rx="92" fill="#151923" stroke="#283044" stroke-width="8"/>
+  <!-- Stylized cartoon clapperboard + play frame -->
+  <rect x="108" y="168" width="296" height="224" rx="34" fill="#F59E0B"/>
+  <rect x="124" y="184" width="264" height="192" rx="22" fill="#151923"/>
+  <!-- Clapper top bar -->
+  <path d="M112 146C112 128.327 126.327 114 144 114H368C385.673 114 400 128.327 400 146V174H112V146Z" fill="#FF6B4A"/>
+  <path d="M168 114L140 174H180L208 114H168Z" fill="#0D1017"/>
+  <path d="M248 114L220 174H260L288 114H248Z" fill="#0D1017"/>
+  <path d="M328 114L300 174H340L368 114H328Z" fill="#0D1017"/>
+  <!-- Play triangle + cartoon eyes -->
+  <path d="M224 236L312 280L224 324V236Z" fill="#F59E0B" stroke="#F1F4F9" stroke-width="10" stroke-linejoin="round"/>
+  <circle cx="176" cy="280" r="14" fill="#38BDF8"/>
+  <circle cx="344" cy="280" r="14" fill="#34D399"/>
+</svg>
